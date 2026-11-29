@@ -6,6 +6,17 @@ Enciclopedia universitaria en modo oscuro: matemáticas, física, química, inge
 - **`web/`** — interfaz en SvelteKit + TypeScript, gestionada con Bun. Se compila como sitio estático.
 - **`content/`** — el conocimiento: un archivo Markdown por tema y las figuras SVG en `content/media/`.
 
+## Despliegue
+
+BigBrain está desplegado como Devin App en **<https://bigbrain--aay8t1cj.preview.devinapps.com>**.
+
+- **Acceso:** solo los miembros de la organización en Devin, con sesión iniciada. No es un sitio abierto al público.
+- **Duración:** corre en la máquina de la sesión de Devin que lo desplegó. Si esa sesión se archiva o termina, queda fuera de línea; una visita la despierta si solo está dormida.
+- **Cómo se sirve:** el binario `api/target/release/bigbrain-api` corre con `PORT=8790` desde la raíz del repo y sirve la API y la web compilada (`web/build`).
+- **Actualizar:** `bun run build` en `web/`, `cargo build --release` en `api/`, reiniciar el proceso con un puerto alterno y llamar a `deploy_devin_app` desde la sesión con el mismo `name = "bigbrain"`.
+
+Para abrirlo al público en general hace falta un hosting propio (por ejemplo Fly.io, Render o Railway): el servidor es un único binario Rust que solo necesita las carpetas `content/` y `web/build` junto a él, apto para Docker.
+
 ## Requisitos
 
 - [Rust](https://rustup.rs) estable
