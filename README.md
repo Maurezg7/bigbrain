@@ -15,7 +15,15 @@ BigBrain está desplegado como Devin App en **<https://bigbrain--aay8t1cj.previe
 - **Cómo se sirve:** el binario `api/target/release/bigbrain-api` corre con `PORT=8790` desde la raíz del repo y sirve la API y la web compilada (`web/build`).
 - **Actualizar:** `bun run build` en `web/`, `cargo build --release` en `api/`, reiniciar el proceso con un puerto alterno y llamar a `deploy_devin_app` desde la sesión con el mismo `name = "bigbrain"`.
 
-Para abrirlo al público en general hace falta un hosting propio (por ejemplo Fly.io, Render o Railway): el servidor es un único binario Rust que solo necesita las carpetas `content/` y `web/build` junto a él, apto para Docker.
+Para abrirlo al público en general, el repo trae un `Dockerfile` completo (web + API + contenido en un solo contenedor) y un `render.yaml` para Render:
+
+1. Creá una cuenta gratis en [Render](https://render.com) (se puede conectar con GitHub, sin tarjeta).
+2. Andá a **New → Blueprint** y elegí el repo `bigbrain`: Render detecta `render.yaml`, compila la imagen y la publica.
+3. Listo: queda una URL pública del tipo `https://bigbrain-xxxx.onrender.com`. Cada push a `main` redeploya solo (`autoDeploy`).
+
+El plan gratuito de Render apaga el servicio tras ~15 minutos sin tráfico y lo despierta al primer pedido (tarda unos segundos). Para que no se apague hace falta el plan pago (US$7/mes) u otro hosting, por ejemplo un VPS.
+
+Para probar la imagen en local: `docker build -t bigbrain . && docker run -p 8787:8787 bigbrain`.
 
 ## Requisitos
 

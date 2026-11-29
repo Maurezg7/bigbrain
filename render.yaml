@@ -1,0 +1,8 @@
+# Render Blueprint: conectá el repo en https://dashboard.render.com/new/blueprint
+services:
+  - type: web
+    name: bigbrain
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/areas
+    autoDeploy: true
