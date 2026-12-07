@@ -38,8 +38,8 @@ En Mojo, SIMD es un **tipo del lenguaje**: `SIMD[tipo, tamaño]`. Los escalares 
 
 ```mojo
 def main():
-    var a = SIMD[DType.float32, 4](1.0, 2.0, 3.0, 4.0)
-    var b = SIMD[DType.float32, 4](10.0, 20.0, 30.0, 40.0)
+    var a = SIMD[.float32, 4](1.0, 2.0, 3.0, 4.0)
+    var b = SIMD[.float32, 4](10.0, 20.0, 30.0, 40.0)
 
     var c = a + b              # una sola instrucción vectorial
     var d = a * b + c
@@ -55,13 +55,13 @@ El patrón típico procesa el grueso del arreglo en bloques del ancho vectorial 
 
 ```mojo
 def sumar_arreglo(datos: List[Float32]) -> Float32:
-    comptime ancho = 8
-    var acumulado = SIMD[DType.float32, ancho](0)
+    comptime ancho = 8      # ancho vectorial, conocido al compilar
+    var acumulado = SIMD[.float32, ancho](0)
     var n = len(datos)
     var i = 0
 
     while i + ancho <= n:
-        var bloque = SIMD[DType.float32, ancho](0)
+        var bloque = SIMD[.float32, ancho](0)
         comptime for j in range(ancho):
             bloque[j] = datos[i + j]
         acumulado += bloque
@@ -91,18 +91,12 @@ SIMD rinde cuando los datos del mismo tipo están **contiguos**. Por eso se pref
 
 ## Paralelismo
 
-Mojo no tiene GIL: el trabajo se reparte entre los núcleos con hilos reales. La biblioteca estándar ofrece una función que ejecuta un cuerpo para cada índice en paralelo:
+Mojo no tiene GIL: el trabajo se reparte entre los núcleos con hilos reales. La biblioteca estándar ofrece una función `parallelize`, que recibe una función de trabajo y la cantidad de tareas, y ejecuta la función una vez por índice repartiendo las llamadas entre los núcleos.
 
-```mojo
-from std.algorithm import parallelize
-
-def procesar_imagen(mut salida: List[Float32], alto: Int, ancho: Int):
-    @parameter
-    def fila(y: Int):
-        for x in range(ancho):
-            salida[y * ancho + x] = calcular_pixel(x, y)
-
-    parallelize[fila](alto)       # una tarea por fila
+```text
+para cada fila y de la imagen, en paralelo:
+    para cada columna x:
+        salida[y × ancho + x] = calcular_pixel(x, y)
 ```
 
 Reglas para que funcione bien:
