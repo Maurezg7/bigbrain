@@ -142,7 +142,7 @@ La lección de fondo es sobre las matemáticas: los postulados no son verdades e
 >
 > $$A = R^2 \cdot 0{,}349 = 6371^2 \cdot 0{,}349 \approx 1{,}42 \cdot 10^7\ \text{km}^2$$
 >
-> Es cerca del $2{,}8\ \%$ de la superficie terrestre, algo menos que el área de América del Sur. Un triángulo del tamaño de una ciudad tendría un exceso imperceptible: por eso la geometría de Euclides funciona en la vida diaria.
+> Es cerca del $2{,}8\ \%$ de la superficie terrestre, aproximadamente el área de la Antártida. Un triángulo del tamaño de una ciudad tendría un exceso imperceptible: por eso la geometría de Euclides funciona en la vida diaria.
 
 > [!NOTE]
 > Hallar la distancia entre Salta ($24{,}8^\circ$ S, $65{,}4^\circ$ O) y Buenos Aires ($34{,}6^\circ$ S, $58{,}4^\circ$ O).
@@ -151,7 +151,7 @@ La lección de fondo es sobre las matemáticas: los postulados no son verdades e
 >
 > $$\cos\frac{d}{R} = (0{,}4195)(0{,}5678) + (0{,}9078)(0{,}8231)(0{,}9925) \approx 0{,}2382 + 0{,}7416 = 0{,}9798$$
 >
-> $d/R = \arccos(0{,}9798) \approx 0{,}2013\ \text{rad}$, y $d \approx 6371 \cdot 0{,}2013 \approx 1280\ \text{km}$.
+> $d/R = \arccos(0{,}9798) \approx 0{,}2011\ \text{rad}$, y $d \approx 6371 \cdot 0{,}2011 \approx 1280\ \text{km}$.
 
 > [!TIP]
 > La prueba más simple para saber en qué geometría estás: sumá los ángulos de un triángulo. Más de $180^\circ$, curvatura positiva; menos, negativa; exactamente $180^\circ$, plana.
