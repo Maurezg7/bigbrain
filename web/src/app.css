@@ -53,6 +53,11 @@ h3 {
 	text-transform: uppercase;
 }
 
+/* El código y las fórmulas distinguen mayúsculas: no se transforman en los títulos. */
+:is(h1, h2, h3) :is(code, .math, .katex) {
+	text-transform: none;
+}
+
 ::selection {
 	background: var(--accent);
 	color: var(--accent-fg);
