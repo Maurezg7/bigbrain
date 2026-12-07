@@ -53,18 +53,18 @@ branches = [
 [[area]]
 slug = "software"
 title = "Software"
-description = "Programar bien: fundamentos, algoritmos y estructuras de datos, ingeniería de software y lenguajes como Python, C, Java, JavaScript y Rust."
+description = "Programar bien: fundamentos, algoritmos y estructuras de datos, ingeniería de software y lenguajes como Python, C, Java, JavaScript, Rust, Go, Zig, Mojo y Goose."
 symbol = "{ }"
 color = "#a3e635"
-branches = ["Fundamentos de programación", "Algoritmos y estructuras de datos", "Ingeniería de software", "Lenguajes", "Rust"]
+branches = ["Fundamentos de programación", "Algoritmos y estructuras de datos", "Ingeniería de software", "Lenguajes", "Rust", "Go", "Zig", "Mojo", "Goose"]
 
 [[area]]
 slug = "informatica"
 title = "Informática"
-description = "Qué pasa debajo del código y cómo se construye software real: lógica digital, arquitectura, sistemas operativos, redes, bases de datos, teoría de la computación, inteligencia artificial, sistemas distribuidos, frameworks de Rust, Java y TypeScript, y buenas prácticas."
+description = "Qué pasa debajo del código y cómo se construye software real: lógica digital, arquitectura, sistemas operativos, redes, bases de datos, teoría de la computación, inteligencia artificial, sistemas distribuidos, frameworks de Rust, Java, TypeScript, Go, Zig y Mojo, y buenas prácticas."
 symbol = "01"
 color = "#f472b6"
-branches = ["Sistemas numéricos y lógica digital", "Arquitectura de computadoras", "Sistemas operativos", "Redes", "Bases de datos", "Teoría de la computación", "Inteligencia artificial", "Sistemas distribuidos y nube", "Frameworks de Rust", "Frameworks de Java", "Frameworks de TypeScript", "Buenas prácticas"]
+branches = ["Sistemas numéricos y lógica digital", "Arquitectura de computadoras", "Sistemas operativos", "Redes", "Bases de datos", "Teoría de la computación", "Inteligencia artificial", "Sistemas distribuidos y nube", "Frameworks de Rust", "Frameworks de Java", "Frameworks de TypeScript", "Frameworks de Go", "Frameworks de Zig y Mojo", "Buenas prácticas"]
 
 [[area]]
 slug = "idiomas"
