@@ -2,7 +2,7 @@
 title = "Inglés: pronunciación"
 summary = "Los sonidos que no existen en español, vocales largas y cortas, la schwa, la terminación -ed, el acento y el ritmo."
 branch = "Inglés"
-order = 2
+order = 3
 level = "Básico"
 tags = ["inglés", "pronunciación", "fonética", "schwa", "acento"]
 +++
@@ -65,13 +65,16 @@ El sonido más frecuente del inglés es la **schwa** /ə/: una vocal débil y ne
 | /dʒ/ | job, age | «ch» con voz |
 | /h/ | house | un soplo suave, no una «j» |
 | /r/ | red | la lengua no toca el paladar ni vibra |
+| /j/ | yes, you | como la «i» de «hielo», sin fricción |
+| /w/ | we, water | labios redondeados, como la «u» de «hueso» |
 | /ŋ/ | sing | «n» hecha con el fondo de la lengua, sin «g» final |
 
 Errores típicos de quien habla español:
 
 - Agregar una «e» antes de la **s inicial**: *school* es /skuːl/, no «eskul».
 - Confundir **b** y **v**: *berry* y *very* son palabras distintas.
-- Pronunciar las consonantes finales débiles: en *bad*, *big* y *have* la última consonante se oye.
+- Comerse o debilitar las **consonantes finales**: en *bad*, *big* y *have* la última consonante se tiene que oír.
+- Pronunciar la **h** como una «j» fuerte, o la **j** y la **y** iguales: *jet* /dʒet/ y *yet* /jet/ son palabras distintas.
 
 ## La terminación -ed
 
@@ -91,7 +94,7 @@ Solo en el tercer caso se agrega una sílaba: *worked* tiene **una** sílaba.
 |---|---|---|
 | /s/ | sonido sin voz | books, stops, cats |
 | /z/ | sonido con voz y vocales | dogs, plays, cars |
-| /ɪz/ | s, z, sh, ch, x, ge | watches, buses, pages |
+| /ɪz/ | sonidos sibilantes: /s/, /z/, /ʃ/, /tʃ/, /dʒ/ (letras s, z, sh, ch, x, ge) | watches, buses, boxes, pages |
 
 ## Letras mudas
 

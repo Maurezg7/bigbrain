@@ -2,7 +2,7 @@
 title = "Inglés: niveles y exámenes internacionales"
 summary = "El Marco Común Europeo de A1 a C2, los exámenes IELTS, TOEFL y Cambridge, y un plan de estudio por nivel."
 branch = "Inglés"
-order = 9
+order = 10
 level = "Básico"
 tags = ["inglés", "MCER", "IELTS", "TOEFL", "Cambridge"]
 +++
@@ -20,7 +20,7 @@ El **MCER** (en inglés, CEFR) describe seis niveles de dominio de un idioma. Si
 | **C1** | Dominio operativo | uso flexible en ámbitos académicos y profesionales, textos largos y exigentes |
 | **C2** | Maestría | entender prácticamente todo y expresarse con precisión y matices |
 
-A y B y C se describen como usuario **básico**, **independiente** y **competente**.
+Los niveles A, B y C se describen, respectivamente, como usuario **básico**, **independiente** y **competente**.
 
 ## Cuánto tiempo lleva
 
@@ -51,9 +51,9 @@ Varían mucho según la lengua materna, el método y la exposición diaria al id
 
 | Examen | Tipo | Validez | Uso principal |
 |---|---|---|---|
-| **IELTS** | un examen, puntaje de 1 a 9 | 2 años | universidades y migración: Reino Unido, Australia, Canadá |
+| **IELTS** | un examen, puntaje por bandas de 0 a 9 | 2 años | universidades y migración: Reino Unido, Australia, Canadá |
 | **TOEFL iBT** | un examen por computadora, 0 a 120 | 2 años | universidades, sobre todo de Estados Unidos |
-| **Cambridge** (B2 First, C1 Advanced, C2 Proficiency) | un examen por nivel | no vence | estudios y trabajo, sobre todo en Europa |
+| **Cambridge** (A2 Key, B1 Preliminary, B2 First, C1 Advanced, C2 Proficiency) | un examen por nivel | no vence | estudios y trabajo, sobre todo en Europa |
 | **TOEIC** | inglés laboral | 2 años | empresas |
 | **Duolingo English Test** | en línea, adaptativo | 2 años | admisión en muchas universidades |
 
@@ -74,10 +74,13 @@ Cada examen apunta a un nivel. Si el resultado es muy bueno o algo flojo, el cer
 
 | MCER | IELTS | TOEFL iBT | Cambridge |
 |---|---|---|---|
+| A2 | menos de 4,0 | menos de 42 | A2 Key |
 | B1 | 4,0 a 5,0 | 42 a 71 | B1 Preliminary |
 | B2 | 5,5 a 6,5 | 72 a 94 | B2 First |
 | C1 | 7,0 a 8,0 | 95 a 113 | C1 Advanced |
 | C2 | 8,5 a 9,0 | 114 a 120 | C2 Proficiency |
+
+Son rangos orientativos: cada organismo publica su propia tabla y las escalas se actualizan (el TOEFL iBT, por ejemplo, está incorporando una escala de 1 a 6 alineada con el MCER junto al puntaje tradicional de 0 a 120).
 
 Los posgrados en el exterior suelen pedir entre B2 alto y C1.
 

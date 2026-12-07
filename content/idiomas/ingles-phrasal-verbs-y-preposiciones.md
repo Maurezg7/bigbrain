@@ -2,7 +2,7 @@
 title = "Inglés: preposiciones y phrasal verbs"
 summary = "In, on y at para tiempo y lugar, preposiciones que dependen de la palabra, y los phrasal verbs más usados con sus tipos."
 branch = "Inglés"
-order = 6
+order = 7
 level = "Intermedio"
 tags = ["inglés", "preposiciones", "phrasal verbs", "vocabulario", "gramática"]
 +++
@@ -16,6 +16,8 @@ De lo general a lo puntual:
 | **in** | períodos largos: meses, años, estaciones, siglos, partes del día | in July, in 2026, in summer, in the morning |
 | **on** | días y fechas | on Monday, on 5 May, on my birthday, on Friday night |
 | **at** | horas y momentos puntuales | at 7 o'clock, at noon, at night, at the weekend |
+
+El inglés británico dice *at the weekend*; el estadounidense, *on the weekend*.
 
 Sin preposición con *this, last, next, every*: *I'll see you **next week**.* (no ~~in next week~~)
 
@@ -104,7 +106,7 @@ Son muy frecuentes en el habla. En registro formal se prefiere el equivalente de
 | Intransitivo | sin objeto | The plane **took off**. |
 | Separable | el objeto va en medio o al final; un pronombre va **siempre en medio** | **Turn** the light **off**. / **Turn off** the light. / **Turn it off**. |
 | Inseparable | el objeto va siempre después | I **look after** my sister. / I **look after** her. |
-| De tres partes | inseparable | I **look forward to** the trip. |
+| De tres partes | inseparable | I'm **looking forward to** the trip. |
 
 > [!WARNING]
 > Con un pronombre, el phrasal verb separable **se separa**: *pick it up*, no ~~pick up it~~.

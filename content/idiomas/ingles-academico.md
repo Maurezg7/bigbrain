@@ -2,7 +2,7 @@
 title = "Inglés académico y técnico"
 summary = "Conectores, voz pasiva, falsos amigos y cómo leer un artículo científico en inglés."
 branch = "Inglés"
-order = 8
+order = 9
 level = "Intermedio"
 tags = ["inglés", "papers", "conectores", "falsos amigos", "escritura"]
 +++
@@ -82,11 +82,63 @@ Palabras que se parecen al español pero significan otra cosa:
 | $a/b$ | *a over b* |
 | $a \neq b$ | *a is not equal to b* |
 | $f(x)$ | *f of x* |
-| $dy/dx$ | *dy dx* / *the derivative of y with respect to x* |
+| $dy/dx$ | *d y d x* / *the derivative of y with respect to x* |
+| $\int_a^b f(x)\,dx$ | *the integral from a to b of f of x d x* |
+| $\sum_{i=1}^{n} x_i$ | *the sum from i equals one to n of x sub i* |
+| $x \to \infty$ | *as x approaches infinity* |
+| $a \le b$ | *a is less than or equal to b* |
+| $a \approx b$ | *a is approximately equal to b* |
+| $\frac{1}{2}$, $\frac{3}{4}$ | *one half*, *three quarters* |
+| $2 \times 10^{-3}$ | *two times ten to the minus three* |
+| $25\ \%$ | *twenty-five per cent* |
 | $3.14$ | *three point one four* |
 
 > [!WARNING]
 > En inglés el separador decimal es el **punto** y el de miles la **coma**: `1,500.25` es mil quinientos coma veinticinco.
+
+## Verbos típicos de un paper
+
+| Para | Verbos |
+|---|---|
+| Decir qué se hizo | *investigate, examine, analyse, measure, carry out, conduct* |
+| Presentar resultados | *show, indicate, reveal, demonstrate, suggest* |
+| Describir cambios | *increase, rise, decrease, drop, remain constant, fluctuate* |
+| Relacionar | *depend on, result in, lead to, be related to, account for* |
+| Opinar sobre otros trabajos | *claim, argue, point out, report, propose* |
+
+Tiempos habituales: **present simple** para hechos y para lo que muestra una figura (*Figure 3 shows…*), **past simple** para lo que se hizo (*The samples were weighed…*) y **present perfect** para el estado del conocimiento (*Several studies have shown…*).
+
+## Registro formal
+
+| Informal | Formal |
+|---|---|
+| a lot of | many, much, a great deal of |
+| get | obtain, receive |
+| big | large, considerable |
+| so | therefore |
+| but | however |
+| find out | determine |
+| don't, can't | do not, cannot |
+
+En textos académicos se evitan las contracciones, los phrasal verbs coloquiales y las preguntas retóricas.
+
+## Escribir un correo a un docente
+
+```text
+Subject: Question about the Thermodynamics assignment
+
+Dear Professor Smith,
+
+I am a second-year student in your Thermodynamics course. I am writing to
+ask whether the deadline for Assignment 2 could be extended until Friday.
+
+Thank you for your time.
+
+Kind regards,
+Ana Pérez
+```
+
+Claves: asunto concreto, saludo con *Dear* + título y apellido, motivo en la primera oración (*I am writing to…*) y cierre con *Kind regards* o *Best regards*.
 
 ## Frases útiles para escribir
 

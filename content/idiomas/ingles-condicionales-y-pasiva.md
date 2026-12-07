@@ -2,7 +2,7 @@
 title = "Inglés: condicionales, voz pasiva y estilo indirecto"
 summary = "Los cuatro tipos de condicional, wish, la voz pasiva en todos los tiempos, el estilo indirecto y las oraciones de relativo."
 branch = "Inglés"
-order = 5
+order = 6
 level = "Intermedio"
 tags = ["inglés", "condicionales", "voz pasiva", "estilo indirecto", "gramática"]
 +++
@@ -24,7 +24,7 @@ Una oración condicional tiene dos partes: la **condición** (con *if*) y el **r
 - **Tercero**: *If I had studied, I would have passed.*
 
 > [!WARNING]
-> Después de *if* **no va *will* ni *would***. Se dice *If it rains…*, no ~~If it will rain~~; *If I had…*, no ~~If I would have~~.
+> En la parte de la condición, después de *if*, **no va *will* ni *would***. Se dice *If it rains…*, no ~~If it will rain~~; *If I had…*, no ~~If I would have~~.
 
 Detalles:
 
@@ -109,7 +109,7 @@ Al contar lo que alguien dijo, el verbo **retrocede un tiempo** si el verbo intr
 | "I **will** call." | She said she **would** call. |
 | "I **can** help." | He said he **could** help. |
 
-También cambian los pronombres y las referencias de tiempo y lugar: *today → that day*, *tomorrow → the next day*, *yesterday → the day before*, *here → there*, *this → that*.
+También cambian los pronombres y las referencias de tiempo y lugar: *today → that day*, *now → then*, *tomorrow → the next day* o *the following day*, *yesterday → the day before*, *last week → the week before*, *here → there*, *this → that*.
 
 Si lo dicho sigue siendo verdad, el cambio de tiempo es opcional: *He said the Earth **is** round.*
 
