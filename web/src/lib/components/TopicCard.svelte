@@ -27,32 +27,41 @@
 		display: flex;
 		flex-direction: column;
 		gap: 0.5rem;
+		height: 100%;
 		padding: 1.1rem 1.2rem;
 		background: var(--bg-card);
-		border: 1px solid var(--border);
-		border-radius: var(--radius);
+		border: 2px solid var(--border);
 		transition:
-			border-color 0.15s,
-			transform 0.15s;
+			border-color 0.12s,
+			transform 0.12s,
+			box-shadow 0.12s;
 	}
 	.card:hover {
-		border-color: var(--area, var(--accent));
-		transform: translateY(-2px);
+		border-color: var(--edge);
+		transform: translate(-2px, -2px);
+		box-shadow: 5px 5px 0 var(--area, var(--accent));
 	}
 	.meta {
 		display: flex;
 		justify-content: space-between;
 		gap: 1rem;
 		color: var(--text-faint);
-		font-size: 0.75rem;
+		font-family: var(--mono);
+		font-size: 0.72rem;
+		text-transform: uppercase;
 	}
 	b {
 		color: #4ade80;
-		font-weight: 600;
+		font-weight: 700;
 	}
 	h3 {
 		margin: 0;
-		font-size: 1.1rem;
+		font-family: var(--font);
+		font-size: 1.05rem;
+		font-weight: 700;
+		letter-spacing: 0;
+		line-height: 1.3;
+		text-transform: none;
 	}
 	p {
 		flex: 1;
@@ -67,7 +76,7 @@
 		margin-top: 0.3rem;
 	}
 	.level {
-		border-color: color-mix(in srgb, var(--area, var(--accent)) 60%, transparent);
+		border-color: var(--area, var(--accent));
 		color: var(--area, var(--accent));
 	}
 </style>

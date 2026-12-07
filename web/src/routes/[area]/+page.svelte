@@ -118,11 +118,11 @@
 		place-items: center;
 		width: 4rem;
 		height: 4rem;
-		border-radius: 16px;
-		background: color-mix(in srgb, var(--area) 16%, transparent);
-		color: var(--area);
+		background: var(--area);
+		box-shadow: 5px 5px 0 rgb(255 255 255 / 0.15);
+		color: var(--accent-fg);
 		font-size: 2rem;
-		font-weight: 700;
+		font-weight: 900;
 	}
 	h1 {
 		margin: 0.2rem 0 0.4rem;
@@ -135,21 +135,22 @@
 	}
 	.bar {
 		max-width: 22rem;
-		height: 6px;
+		height: 10px;
 		margin-top: 1rem;
 		overflow: hidden;
-		background: var(--border);
-		border-radius: 999px;
+		background: var(--bg-raised);
+		border: 1px solid var(--edge);
 	}
 	.bar div {
 		height: 100%;
 		background: var(--area);
-		border-radius: 999px;
 	}
 	.read {
 		margin: 0.4rem 0 0;
 		color: var(--text-faint);
-		font-size: 0.85rem;
+		font-family: var(--mono);
+		font-size: 0.78rem;
+		text-transform: uppercase;
 	}
 	.tools {
 		display: flex;
@@ -161,9 +162,8 @@
 		flex: 1 1 16rem;
 		max-width: 28rem;
 		padding: 0.55rem 1rem;
-		background: var(--bg-raised);
-		border: 1px solid var(--border);
-		border-radius: 999px;
+		background: var(--bg);
+		border: 2px solid var(--edge);
 		color: var(--text);
 		font: inherit;
 		font-size: 0.95rem;
@@ -171,28 +171,31 @@
 	input:focus {
 		border-color: var(--area);
 		outline: 0;
+		box-shadow: 4px 4px 0 var(--area);
 	}
 	.levels {
 		display: flex;
-		padding: 3px;
-		background: var(--bg-raised);
-		border: 1px solid var(--border);
-		border-radius: 999px;
+		background: var(--bg);
+		border: 2px solid var(--edge);
 	}
 	.levels button {
-		padding: 0.3rem 0.8rem;
+		padding: 0.4rem 0.8rem;
 		background: none;
 		border: 0;
-		border-radius: 999px;
+		border-left: 2px solid var(--edge);
 		color: var(--text-dim);
-		font: inherit;
-		font-size: 0.85rem;
+		font-family: var(--mono);
+		font-size: 0.78rem;
+		text-transform: uppercase;
 		cursor: pointer;
 	}
+	.levels button:first-child {
+		border-left: 0;
+	}
 	.levels button[aria-pressed='true'] {
-		background: color-mix(in srgb, var(--area) 18%, transparent);
-		color: var(--area);
-		font-weight: 600;
+		background: var(--area);
+		color: var(--accent-fg);
+		font-weight: 700;
 	}
 	.branches {
 		display: flex;
@@ -203,9 +206,9 @@
 	.branches a {
 		padding: 0.25rem 0.7rem;
 		border: 1px solid var(--border);
-		border-radius: 999px;
 		color: var(--text-dim);
-		font-size: 0.82rem;
+		font-family: var(--mono);
+		font-size: 0.78rem;
 	}
 	.branches a:hover {
 		border-color: var(--area);
@@ -220,6 +223,8 @@
 	.empty {
 		margin: 1.2rem 0 0;
 		color: var(--text-dim);
+		font-family: var(--mono);
+		font-size: 0.85rem;
 	}
 	.empty button {
 		padding: 0;
@@ -242,9 +247,8 @@
 	}
 	h2::before {
 		content: '';
-		width: 4px;
+		width: 8px;
 		height: 1.1em;
-		border-radius: 2px;
 		background: var(--area);
 	}
 	.grid {

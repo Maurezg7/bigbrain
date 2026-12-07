@@ -215,11 +215,11 @@
 		position: fixed;
 		inset: 0 0 auto;
 		z-index: 20;
-		height: 3px;
+		height: 6px;
 	}
 	.progress div {
 		height: 100%;
-		background: linear-gradient(90deg, var(--area), var(--accent-2));
+		background: var(--area);
 		transform-origin: left;
 	}
 	.layout {
@@ -245,8 +245,11 @@
 	.area-link {
 		display: block;
 		margin-bottom: 0.6rem;
-		color: var(--area);
-		font-weight: 700;
+		padding: 0.3rem 0.6rem;
+		background: var(--area);
+		color: var(--accent-fg);
+		font-family: var(--display);
+		text-transform: uppercase;
 	}
 	.side details,
 	.side-inner details {
@@ -281,7 +284,7 @@
 	.side-inner li a {
 		display: block;
 		padding: 0.28rem 0.6rem;
-		border-left: 2px solid var(--border);
+		border-left: 3px solid var(--border);
 		color: var(--text-dim);
 	}
 	.side li a:hover,
@@ -294,9 +297,9 @@
 	}
 	li a[aria-current='page'] {
 		border-left-color: var(--area);
-		background: color-mix(in srgb, var(--area) 10%, transparent);
+		background: var(--bg-raised);
 		color: var(--area);
-		font-weight: 600;
+		font-weight: 700;
 	}
 	.fold {
 		display: none;
@@ -306,8 +309,7 @@
 		margin-bottom: 0.6rem;
 		padding: 0 1rem;
 		background: var(--bg-card);
-		border: 1px solid var(--border);
-		border-radius: var(--radius);
+		border: 2px solid var(--edge);
 		font-size: 0.92rem;
 	}
 	.fold > details > summary::after {
@@ -339,24 +341,32 @@
 		gap: 0.6rem 1rem;
 		margin-top: 3rem;
 		padding-top: 1.5rem;
-		border-top: 1px solid var(--border);
+		border-top: 3px solid var(--edge);
 		color: var(--text-faint);
 		font-size: 0.85rem;
 	}
 	.finish button {
 		padding: 0.6rem 1.1rem;
 		background: var(--area);
-		border: 1px solid var(--area);
-		border-radius: 999px;
-		color: #0b0d14;
-		font: inherit;
-		font-size: 0.95rem;
-		font-weight: 700;
+		border: 2px solid var(--edge);
+		box-shadow: 5px 5px 0 var(--edge);
+		color: var(--accent-fg);
+		font-family: var(--display);
+		font-size: 0.9rem;
+		text-transform: uppercase;
 		cursor: pointer;
+		transition:
+			transform 0.1s,
+			box-shadow 0.1s;
+	}
+	.finish button:active {
+		transform: translate(5px, 5px);
+		box-shadow: none;
 	}
 	.finish button.done {
-		background: none;
+		background: var(--bg);
 		border-color: #4ade80;
+		box-shadow: 5px 5px 0 #4ade80;
 		color: #4ade80;
 	}
 	.top {
@@ -366,19 +376,22 @@
 		z-index: 15;
 		width: 2.8rem;
 		height: 2.8rem;
-		background: var(--bg-card);
-		border: 1px solid var(--border);
-		border-radius: 50%;
-		color: var(--text);
+		background: var(--accent);
+		border: 2px solid var(--edge);
+		box-shadow: 4px 4px 0 var(--edge);
+		color: var(--accent-fg);
 		font-size: 1.1rem;
+		font-weight: 900;
 		cursor: pointer;
 	}
 	.top:hover {
-		border-color: var(--accent);
+		transform: translate(-2px, -2px);
 	}
 	.crumbs {
 		color: var(--text-faint);
-		font-size: 0.85rem;
+		font-family: var(--mono);
+		font-size: 0.78rem;
+		text-transform: uppercase;
 	}
 	.crumbs a:hover {
 		color: var(--area);
@@ -397,7 +410,7 @@
 		flex-wrap: wrap;
 		gap: 0.4rem;
 		padding-bottom: 1.5rem;
-		border-bottom: 1px solid var(--border);
+		border-bottom: 3px solid var(--edge);
 	}
 	.level {
 		border-color: var(--area);
@@ -411,7 +424,7 @@
 	aside li a {
 		display: block;
 		padding: 0.25rem 0.8rem;
-		border-left: 2px solid var(--border);
+		border-left: 3px solid var(--border);
 		color: var(--text-dim);
 	}
 	aside li a:hover {
@@ -420,6 +433,7 @@
 	aside li a.active {
 		border-left-color: var(--area);
 		color: var(--area);
+		font-weight: 700;
 	}
 	.pager {
 		display: grid;
@@ -433,12 +447,15 @@
 		gap: 0.2rem;
 		padding: 0.9rem 1.1rem;
 		background: var(--bg-card);
-		border: 1px solid var(--border);
-		border-radius: var(--radius);
-		font-weight: 600;
+		border: 2px solid var(--edge);
+		font-weight: 700;
+		transition:
+			transform 0.12s,
+			box-shadow 0.12s;
 	}
 	.pager a:hover {
-		border-color: var(--area);
+		transform: translate(-2px, -2px);
+		box-shadow: 5px 5px 0 var(--area);
 	}
 	.pager .next {
 		text-align: right;
@@ -453,14 +470,20 @@
 		line-height: 1.75;
 	}
 	.prose :global(h2) {
-		margin: 2.4rem 0 0.8rem;
-		padding-top: 0.4rem;
-		font-size: 1.55rem;
+		margin: 2.6rem 0 0.9rem;
+		padding-top: 0.8rem;
+		border-top: 3px solid var(--edge);
+		font-size: 1.45rem;
+	}
+	.prose :global(h2:first-child) {
+		margin-top: 1.6rem;
+		padding-top: 0;
+		border-top: 0;
 	}
 	.prose :global(h3) {
 		margin: 1.8rem 0 0.5rem;
 		color: var(--area);
-		font-size: 1.15rem;
+		font-size: 1.05rem;
 	}
 	.prose :global(a) {
 		color: var(--area);
@@ -480,8 +503,7 @@
 		height: auto;
 		margin: 1.6rem auto 0.4rem;
 		background: var(--bg-raised);
-		border: 1px solid var(--border);
-		border-radius: var(--radius);
+		border: 2px solid var(--edge);
 	}
 	.prose :global(p:has(> img) + p > em:only-child) {
 		display: block;
@@ -493,7 +515,6 @@
 		padding: 0.12em 0.4em;
 		background: var(--bg-raised);
 		border: 1px solid var(--border);
-		border-radius: 6px;
 		font-family: var(--mono);
 		font-size: 0.88em;
 	}
@@ -511,9 +532,8 @@
 	.prose :global(.code-box) {
 		margin: 1.4rem 0;
 		overflow: hidden;
-		background: #0e111a;
-		border: 1px solid var(--border);
-		border-radius: var(--radius);
+		background: #050505;
+		border: 2px solid var(--edge);
 	}
 	.prose :global(.code-bar) {
 		display: flex;
@@ -521,10 +541,11 @@
 		justify-content: space-between;
 		padding: 0.35rem 0.6rem 0.35rem 1.2rem;
 		background: var(--bg-raised);
-		border-bottom: 1px solid var(--border);
-		color: var(--text-faint);
+		border-bottom: 2px solid var(--edge);
+		color: var(--text-dim);
+		font-family: var(--mono);
 		font-size: 0.75rem;
-		font-weight: 600;
+		font-weight: 700;
 		letter-spacing: 0.06em;
 		text-transform: uppercase;
 	}
@@ -532,7 +553,6 @@
 		padding: 0.2rem 0.6rem;
 		background: none;
 		border: 1px solid var(--border);
-		border-radius: 6px;
 		color: var(--text-dim);
 		font: inherit;
 		letter-spacing: 0;
@@ -601,8 +621,7 @@
 	.prose :global(.table-wrap) {
 		overflow-x: auto;
 		margin: 1.4rem 0;
-		border: 1px solid var(--border);
-		border-radius: var(--radius);
+		border: 2px solid var(--edge);
 	}
 	.prose :global(table) {
 		width: 100%;
@@ -626,18 +645,22 @@
 		background: color-mix(in srgb, var(--bg-raised) 60%, transparent);
 	}
 	.prose :global(tbody tr:hover) {
-		background: color-mix(in srgb, var(--area) 7%, transparent);
+		background: var(--bg-raised);
 	}
 	.prose :global(th) {
-		background: var(--bg-raised);
-		color: var(--area);
+		background: var(--area);
+		border-bottom: 2px solid var(--edge);
+		color: var(--accent-fg);
+		font-family: var(--mono);
+		font-size: 0.82rem;
+		text-transform: uppercase;
 	}
 	.prose :global(blockquote) {
 		margin: 1.4rem 0;
 		padding: 0.2rem 1.2rem;
-		background: color-mix(in srgb, var(--area) 8%, var(--bg-card));
-		border-left: 3px solid var(--area);
-		border-radius: 0 var(--radius) var(--radius) 0;
+		background: var(--bg-card);
+		border: 2px solid var(--area);
+		border-left-width: 10px;
 	}
 	.prose :global(.markdown-alert-tip) {
 		--area: #4ade80;
@@ -652,6 +675,7 @@
 		display: block;
 		padding-top: 0.8rem;
 		color: var(--area);
+		font-family: var(--mono);
 		font-size: 0.75rem;
 		font-weight: 700;
 		letter-spacing: 0.1em;
