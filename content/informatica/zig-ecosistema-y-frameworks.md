@@ -145,7 +145,7 @@ Un `packed struct` define la posición exacta de cada bit, y `volatile` impide q
 Zig genera módulos WebAssembly pequeños, porque no arrastra *runtime*:
 
 ```bash
-zig build-exe calculo.zig -target wasm32-freestanding -fno-entry --export=sumar -O ReleaseSmall
+zig build-exe calculo.zig -target wasm32-freestanding -fno-entry --export=sumar
 ```
 
 ```zig
