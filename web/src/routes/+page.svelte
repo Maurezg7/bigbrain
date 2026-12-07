@@ -82,23 +82,17 @@
 	.hero {
 		padding: 5rem 0 3.5rem;
 		text-align: center;
-		background: radial-gradient(
-			60% 70% at 50% 0%,
-			color-mix(in srgb, var(--accent) 18%, transparent),
-			transparent
-		);
+		border-bottom: 3px solid var(--edge);
 	}
 	h1 {
 		max-width: 18ch;
 		margin: 0.6rem auto 1rem;
 		font-size: clamp(2.2rem, 6vw, 3.8rem);
-		font-weight: 800;
 	}
 	h1 span {
-		background: linear-gradient(90deg, var(--accent), var(--accent-2));
-		-webkit-background-clip: text;
-		background-clip: text;
-		color: transparent;
+		padding: 0 0.15em;
+		background: var(--accent);
+		color: var(--accent-fg);
 	}
 	.lead {
 		max-width: 58ch;
@@ -113,33 +107,46 @@
 	.stats {
 		display: flex;
 		justify-content: center;
-		gap: 2.5rem;
-		margin: 2rem 0 0;
+		gap: 0;
+		margin: 2rem auto 0;
+		width: fit-content;
+		border: 2px solid var(--edge);
+	}
+	.stats div {
+		padding: 0.5rem 2rem;
+		border-left: 2px solid var(--edge);
+	}
+	.stats div:first-child {
+		border-left: 0;
 	}
 	dt {
+		font-family: var(--display);
 		font-size: 1.8rem;
-		font-weight: 800;
 		line-height: 1.1;
+		color: var(--accent);
 	}
 	dd {
 		margin: 0;
 		color: var(--text-faint);
-		font-size: 0.85rem;
+		font-family: var(--mono);
+		font-size: 0.78rem;
+		text-transform: uppercase;
+		letter-spacing: 0.08em;
 	}
 	.features {
 		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
 		gap: 1rem;
-		margin-bottom: 3rem;
+		margin-block: 3rem;
 	}
 	.features div {
 		padding: 1rem 1.2rem;
-		border: 1px solid var(--border);
-		border-radius: var(--radius);
+		background: var(--bg-card);
+		border: 2px solid var(--border);
 	}
 	.features h3 {
 		margin: 0 0 0.3rem;
-		font-size: 1rem;
+		font-size: 0.95rem;
 	}
 	.features p {
 		margin: 0;
@@ -151,10 +158,10 @@
 		color: var(--area);
 	}
 	.bar {
-		height: 4px;
+		height: 8px;
 		overflow: hidden;
-		background: var(--border);
-		border-radius: 999px;
+		background: var(--bg-raised);
+		border: 1px solid var(--border);
 	}
 	.bar div {
 		height: 100%;
@@ -164,41 +171,44 @@
 		margin: 0 0 1.2rem;
 		font-size: 1.4rem;
 	}
+	h2::after {
+		content: '';
+		display: block;
+		width: 3rem;
+		height: 4px;
+		margin-top: 0.4rem;
+		background: var(--accent);
+	}
 	.grid {
 		display: grid;
 		grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-		gap: 1rem;
+		gap: 1.2rem;
 	}
 	.area {
 		display: flex;
 		flex-direction: column;
 		gap: 0.6rem;
 		padding: 1.4rem;
-		background: linear-gradient(
-			160deg,
-			color-mix(in srgb, var(--area) 9%, var(--bg-card)),
-			var(--bg-card) 55%
-		);
-		border: 1px solid var(--border);
-		border-radius: var(--radius);
+		background: var(--bg-card);
+		border: 2px solid var(--edge);
+		box-shadow: 6px 6px 0 rgb(255 255 255 / 0.08);
 		transition:
-			border-color 0.15s,
-			transform 0.15s;
+			transform 0.12s,
+			box-shadow 0.12s;
 	}
 	.area:hover {
-		border-color: var(--area);
-		transform: translateY(-3px);
+		transform: translate(-3px, -3px);
+		box-shadow: 9px 9px 0 var(--area);
 	}
 	.symbol {
 		display: grid;
 		place-items: center;
 		width: 2.8rem;
 		height: 2.8rem;
-		border-radius: 12px;
-		background: color-mix(in srgb, var(--area) 16%, transparent);
-		color: var(--area);
+		background: var(--area);
+		color: var(--accent-fg);
 		font-size: 1.4rem;
-		font-weight: 700;
+		font-weight: 900;
 	}
 	h3 {
 		margin: 0.2rem 0 0;
@@ -221,7 +231,10 @@
 	}
 	.count {
 		color: var(--area);
-		font-size: 0.88rem;
-		font-weight: 600;
+		font-family: var(--mono);
+		font-size: 0.85rem;
+		font-weight: 700;
+		text-transform: uppercase;
+		letter-spacing: 0.05em;
 	}
 </style>

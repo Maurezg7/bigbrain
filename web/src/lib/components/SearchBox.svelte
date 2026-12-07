@@ -130,16 +130,15 @@
 		align-items: center;
 		gap: 0.5rem;
 		padding: 0.45rem 0.8rem;
-		background: var(--bg-raised);
-		border: 1px solid var(--border);
-		border-radius: 999px;
+		background: var(--bg);
+		border: 2px solid var(--edge);
 		transition:
 			border-color 0.15s,
 			box-shadow 0.15s;
 	}
 	form:focus-within {
 		border-color: var(--accent);
-		box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 18%, transparent);
+		box-shadow: 4px 4px 0 var(--accent);
 	}
 	form.large {
 		padding: 0.85rem 1.2rem;
@@ -169,7 +168,6 @@
 	kbd {
 		padding: 0 0.4rem;
 		border: 1px solid var(--border);
-		border-radius: 5px;
 		color: var(--text-faint);
 		font-family: var(--mono);
 		font-size: 0.75rem;
@@ -188,9 +186,8 @@
 		padding: 0.4rem;
 		overflow: hidden;
 		background: var(--bg-card);
-		border: 1px solid var(--border);
-		border-radius: var(--radius);
-		box-shadow: 0 16px 40px rgb(0 0 0 / 0.5);
+		border: 2px solid var(--edge);
+		box-shadow: 6px 6px 0 var(--accent);
 		font-size: 0.92rem;
 		list-style: none;
 		text-align: left;
@@ -199,15 +196,21 @@
 		display: flex;
 		flex-direction: column;
 		padding: 0.5rem 0.7rem;
-		border-radius: 9px;
 	}
 	.suggestions a:hover,
 	.suggestions a.active {
-		background: color-mix(in srgb, var(--accent) 14%, transparent);
+		background: var(--accent);
+		color: var(--accent-fg);
+	}
+	.suggestions a:hover span,
+	.suggestions a.active span {
+		color: var(--accent-fg);
 	}
 	.suggestions span {
 		color: var(--text-faint);
-		font-size: 0.8rem;
+		font-family: var(--mono);
+		font-size: 0.75rem;
+		text-transform: uppercase;
 	}
 	.all {
 		color: var(--accent);
