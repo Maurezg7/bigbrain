@@ -2,7 +2,7 @@
 title = "Inglés: vocabulario, formación de palabras y falsos amigos"
 summary = "Prefijos y sufijos, cognados, falsos amigos, colocaciones, comparativos y los pares de palabras que se confunden."
 branch = "Inglés"
-order = 7
+order = 8
 level = "Intermedio"
 tags = ["inglés", "vocabulario", "falsos amigos", "colocaciones", "prefijos"]
 +++
@@ -29,7 +29,7 @@ Cerca de la mitad del vocabulario inglés viene del latín o del francés, así 
 | -mente | -ly | normalmente → normally |
 | -oso | -ous | famoso → famous, nervioso → nervous |
 | -ico | -ic, -ical | económico → economic, típico → typical |
-| -ar, -er, -ir | -ate | crear → create, calcular → calculate |
+| -ar (muchos verbos) | -ate | crear → create, calcular → calculate |
 | -ista | -ist | artista → artist |
 | -encia, -ancia | -ence, -ance | diferencia → difference, importancia → importance |
 | -ble | -ble | posible → possible |
@@ -56,7 +56,7 @@ Palabras que se parecen pero significan otra cosa.
 | large | grande | largo | long |
 | lecture | clase, conferencia | lectura | reading |
 | argument | discusión; argumento lógico | argumento (de una obra) | plot |
-| constipated | estreñido | constipado | to have a cold |
+| constipated | estreñido | constipado, resfriado | have a cold |
 | fabric | tela | fábrica | factory |
 | compromise | acuerdo en que ambos ceden | compromiso | commitment |
 | resume | reanudar | resumir | summarize |
@@ -71,7 +71,7 @@ Palabras que se parecen pero significan otra cosa.
 |---|---|---|
 | un-, in-, im-, il-, ir- | negación | unhappy, incorrect, impossible, illegal, irregular |
 | dis- | contrario | disagree, disappear |
-| mis- | mal | misunderstand, mistake |
+| mis- | mal | misunderstand, misspell |
 | re- | otra vez | rewrite, rebuild |
 | over- | demasiado | overestimate, overheat |
 | under- | insuficiente | underestimate |
@@ -88,7 +88,7 @@ El sufijo indica la **categoría** de la palabra, lo que ayuda a entender una or
 |---|---|---|
 | Sustantivos | -tion, -ment, -ness, -ity, -er, -ist, -ship, -ance | development, happiness, teacher, friendship |
 | Adjetivos | -ful, -less, -able, -ous, -ive, -al, -ic | useful, useless, reliable, active |
-| Verbos | -ize, -ify, -en, -ate | organize, simplify, widen |
+| Verbos | -ize, -ify, -en, -ate | organize, simplify, widen, activate |
 | Adverbios | -ly | quickly, carefully |
 
 Una familia completa:
@@ -107,7 +107,7 @@ Son palabras que «van juntas» por costumbre. Traducir literalmente da errores.
 | Correcto | No se dice | Español |
 |---|---|---|
 | **make** a mistake | ~~do a mistake~~ | cometer un error |
-| **make** a decision | ~~take~~ (en EE. UU.) | tomar una decisión |
+| **make** a decision | ~~do a decision~~ | tomar una decisión |
 | **do** homework | ~~make homework~~ | hacer la tarea |
 | **do** research | ~~make research~~ | investigar |
 | **take** a photo | ~~make a photo~~ | sacar una foto |
@@ -117,6 +117,8 @@ Son palabras que «van juntas» por costumbre. Traducir literalmente da errores.
 | **heavy** rain | ~~strong rain~~ | lluvia fuerte |
 | **strong** coffee | ~~heavy coffee~~ | café fuerte |
 | **pay** attention | ~~put attention~~ | prestar atención |
+
+En inglés británico también se dice *take a decision*, sobre todo en registro formal; *make a decision* es correcto en todas las variedades.
 
 **Make** se usa en general para crear o producir (*make a cake, make a plan, make money*); **do**, para actividades y tareas (*do exercise, do the shopping, do your best*).
 

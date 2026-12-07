@@ -2,7 +2,7 @@
 title = "Inglés: sustantivos, artículos y cuantificadores"
 summary = "Plurales, contables e incontables, a, an y the, some y any, much y many, y el posesivo con 's."
 branch = "Inglés"
-order = 3
+order = 4
 level = "Básico"
 tags = ["inglés", "artículos", "sustantivos", "cuantificadores", "gramática"]
 +++
@@ -71,7 +71,7 @@ Se usa cuando quien escucha sabe **de cuál** se habla.
 | Queda definido por lo que sigue | the book on the table |
 | Superlativos y ordinales | the best, the first |
 | Instrumentos musicales | play the guitar |
-| Ríos, mares, cordilleras, países en plural | the Amazon, the Andes, the United States |
+| Ríos, mares, cordilleras, países en plural o con *kingdom*, *republic*, *states* | the Amazon, the Andes, the Netherlands, the United Kingdom, the United States |
 
 ## Sin artículo
 
@@ -86,7 +86,9 @@ Es la diferencia más grande con el español.
 | Días y meses | on **Monday** | el lunes |
 | Deportes | play **football** | jugar al fútbol |
 | Ciudades y la mayoría de los países | **Argentina** | la Argentina |
-| Instituciones según su función | go to **school**, be in **hospital** | ir a la escuela |
+| Instituciones según su función | go to **school**, go to **university**, be in **prison** | ir a la escuela |
+
+En inglés británico se dice *be in hospital*; en el estadounidense, *be in **the** hospital*.
 
 > [!WARNING]
 > *I like **the** music* no significa «me gusta la música» en general, sino una música concreta. En general se dice *I like music*.

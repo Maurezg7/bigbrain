@@ -2,6 +2,7 @@ import hljs from 'highlight.js/lib/core';
 import bash from 'highlight.js/lib/languages/bash';
 import c from 'highlight.js/lib/languages/c';
 import dockerfile from 'highlight.js/lib/languages/dockerfile';
+import go from 'highlight.js/lib/languages/go';
 import http from 'highlight.js/lib/languages/http';
 import ini from 'highlight.js/lib/languages/ini';
 import java from 'highlight.js/lib/languages/java';
@@ -15,9 +16,12 @@ import typescript from 'highlight.js/lib/languages/typescript';
 import xml from 'highlight.js/lib/languages/xml';
 import yaml from 'highlight.js/lib/languages/yaml';
 
-const languages = { bash, c, dockerfile, http, ini, java, javascript, json, kotlin, python, rust, sql, typescript, xml, yaml };
+const languages = { bash, c, dockerfile, go, http, ini, java, javascript, json, kotlin, python, rust, sql, typescript, xml, yaml };
 for (const [name, language] of Object.entries(languages)) hljs.registerLanguage(name, language);
 hljs.registerAliases(['toml'], { languageName: 'ini' });
+// Sin gramática propia en highlight.js: se colorean con la del lenguaje más parecido.
+hljs.registerAliases(['mojo'], { languageName: 'python' });
+hljs.registerAliases(['zig', 'goose'], { languageName: 'rust' });
 hljs.registerAliases(['tsx'], { languageName: 'typescript' });
 hljs.registerAliases(['svelte', 'vue', 'html'], { languageName: 'xml' });
 
@@ -29,6 +33,10 @@ const LABELS: Record<string, string> = {
 	typescript: 'TypeScript',
 	c: 'C',
 	rust: 'Rust',
+	go: 'Go',
+	zig: 'Zig',
+	mojo: 'Mojo',
+	goose: 'Goose',
 	java: 'Java',
 	kotlin: 'Kotlin',
 	python: 'Python',
